@@ -1,0 +1,9 @@
+{
+  "weight_medians_by_equipment": {
+    "Dry Van": 31447.0,
+    "Flatbed": 31531.5,
+    "Reefer": 31590.0
+  },
+  "global_weight_median": 31503.0,
+  "market_index_fallback_median": 1.06673
+}

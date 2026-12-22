@@ -1,0 +1,11 @@
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+catboost>=1.2.0
+lightgbm>=4.3.0
+optuna>=3.6.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+jupyter>=1.0.0
+nbconvert>=7.0.0
+ipykernel>=6.0.0

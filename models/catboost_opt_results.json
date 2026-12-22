@@ -1,0 +1,20 @@
+{
+  "best_params": {
+    "iterations": 666,
+    "learning_rate": 0.01336293433896611,
+    "depth": 6,
+    "l2_leaf_reg": 6.883499609568389,
+    "random_strength": 1.1502038939602055,
+    "bagging_temperature": 0.9679467377028744,
+    "subsample": 0.9505050855294731,
+    "colsample_bylevel": 0.7104043465282136
+  },
+  "best_cv_mae": 139.2713,
+  "holdout": {
+    "rmse": 712.11,
+    "mae": 142.37,
+    "mape": 7.43,
+    "wape": 6.02,
+    "r2": 0.7927
+  }
+}
